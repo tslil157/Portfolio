@@ -38,6 +38,12 @@ Software Engineer with 8 years of experience in software development, specializi
 
 ---
 
+### 05 | Emunah Reminders
+
+[View Project on GitHub](https://github.com/yardenswisa11-oss/emunah-reminders)
+
+---
+
 ## Professional Services
 
 - AI-Powered Application Development
