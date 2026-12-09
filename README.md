@@ -1,20 +1,52 @@
 # Tslil Amrusi | Software Engineer
 
-## AI & Full Stack Development
+### AI Solutions | Full Stack Development | MVP Development
 
-Software Engineer with 8 years of experience in software development, AI-powered applications and cloud solutions.
+Software Engineer with 8 years of experience in software development, specializing in full-stack applications, AI integrations, cloud solutions, and digital product development.
 
-## Technical Skills
+## Technical Expertise
 
-React | JavaScript | Node.js | AWS | Supabase | MySQL | MongoDB | AI
+- **Frontend:** React, JavaScript
+- **Backend:** Node.js, REST APIs, Microservices
+- **Databases:** MySQL, MongoDB, Supabase
+- **Cloud & DevOps:** AWS, Azure, Docker, GitHub
+- **AI:** AI Integrations, AI-Powered Applications, Automation
 
 ## Selected Projects
 
-Projects, live demos and technical case studies.
+### 01 | Zimmer Order
+
+[View Project on GitHub](https://github.com/Tslil157-bot/zimmer-order)
+
+---
+
+### 02 | Business Buddy
+
+[View Project on GitHub](https://github.com/Tslil157-bot/business-buddy-plan)
+
+---
+
+### 03 | Chat Buddy Connect
+
+[View Project on GitHub](https://github.com/Tslil157-bot/chat-buddy-connect-78)
+
+---
+
+### 04 | Investor Horizon
+
+[View Project on GitHub](https://github.com/Tslil157-bot/investor-horizon)
+
+---
 
 ## Professional Services
 
-- AI-powered applications
+- AI-Powered Application Development
+- AI Integrations & Automation
 - Full Stack Development
 - MVP Development
-- AI Integrations & Automation
+- Interactive Prototypes
+- Custom Software Solutions
+
+## Availability
+
+Open to freelance opportunities, remote collaborations, and AI development projects.
