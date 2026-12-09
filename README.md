@@ -1,104 +1,72 @@
 
 # Tslil Amrusi
-### Senior Software Engineer | AI Solutions & Full Stack Development
+
+### Senior Software Engineer | AI-Driven Software Development
 
 **8 Years of Software Engineering Experience**
 
-Building intelligent digital products, AI-powered applications, and scalable business solutions — from concept to implementation.
+I am a software engineer specializing in AI-driven software development, full-stack applications, cloud infrastructure, and digital product development.
 
-I combine software engineering experience, product thinking, AI technologies, and cloud infrastructure to transform business ideas into functional digital products.
+I combine traditional software engineering expertise with modern AI-assisted development tools to design, develop, test, and deploy functional software products.
+
+My approach focuses on technical ownership, architecture, security, maintainability, and business value — from initial concept to production.
 
 ---
 
-## Core Expertise
+## Technology Stack
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AI](https://img.shields.io/badge/Artificial_Intelligence-6842FF?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![AI](https://img.shields.io/badge/AI_Driven_Development-6842FF?style=for-the-badge)
 
 ---
 
-## Featured Projects
+# Featured Live Applications
 
-### 01 — Business Buddy
-#### AI-Powered Business Planning Assistant
+## 01 — NXTCHAT
+### Intelligent Sales Chat Platform
 
-An intelligent business planning platform that transforms entrepreneurial ideas into structured business plans through conversational AI.
+A smart conversational platform designed to support customer engagement and sales communication for businesses.
 
-**Key capabilities:**
-- AI-powered business consultation
-- Personalized conversational experience
-- Structured business plan generation
-- Market analysis and competitive planning
-- Financial and operational planning
+**Project highlights:**
 
-**Business value:** Making professional business planning more accessible to entrepreneurs and small businesses.
+- Intelligent conversational interfaces
+- Customer engagement workflows
+- Business-oriented chat experiences
+- AI-assisted product development
+- Live web application deployment
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-059669?style=for-the-badge)](https://business-buddy-plan.lovable.app)
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/Tslil157-bot/business-buddy-plan)
+**Business objective:** Improve digital customer interactions through intelligent conversational experiences.
 
-<!-- Add screenshot: assets/business-buddy.png -->
-
----
-
-### 02 — NXTCHAT
-#### Intelligent Conversational Solutions for Businesses
-
-A smart sales-oriented chat solution designed to support digital customer communication and business engagement.
-
-**Project focus:**
-- Conversational AI
-- Customer engagement
-- Business-oriented communication
-- Intelligent sales experiences
-
-**Business value:** Supporting more efficient customer interactions through intelligent conversational interfaces.
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-059669?style=for-the-badge)](https://chat.nxtpro-ai.com)
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/Tslil157-bot/chat-buddy-connect-78)
+[![Live Application](https://img.shields.io/badge/Live_Application-059669?style=for-the-badge)](https://chat.nxtpro-ai.com)
 
 <!-- Add screenshot: assets/nxtchat.png -->
 
 ---
 
-### 03 — Investor Horizon
-#### Investor Relationship & Task Management
+## 02 — B'Emunah Shlema
+### E-Commerce & Digital Business Platform
 
-A business management application designed to organize investor-related activities, follow-ups, and tasks.
+A customer-facing e-commerce platform developed for an active retail business, combining digital commerce, branding, customer experience, and business operations.
 
-**Project focus:**
-- Investor tracking
-- Task management
-- Structured business workflows
-- Centralized information management
+**Project highlights:**
 
-**Business value:** Helping entrepreneurs organize investor relationships and manage business development activities.
+- E-commerce functionality
+- Product catalog management
+- Customer-facing workflows
+- Responsive user experience
+- Real-world business requirements
+- Live commercial website
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-059669?style=for-the-badge)](https://investor-horizon.lovable.app)
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/Tslil157-bot/investor-horizon)
-
-<!-- Add screenshot: assets/investor-horizon.png -->
-
----
-
-### 04 — B'Emunah Shlema
-#### Digital Commerce & Business Platform
-
-A digital platform developed for an active business, combining brand identity, customer experience, and online commerce.
-
-**Project focus:**
-- E-commerce experience
-- Customer-oriented digital design
-- Business website development
-- Digital product implementation
-
-**Business value:** Translating real business requirements into a customer-facing digital solution.
+**Business objective:** Translate business requirements into a functional digital commerce experience.
 
 [![Live Website](https://img.shields.io/badge/Live_Website-059669?style=for-the-badge)](https://bemunashlema.co.il/shop)
 
@@ -106,59 +74,130 @@ A digital platform developed for an active business, combining brand identity, c
 
 ---
 
-### 05 — Zimmer Order
-#### Hospitality Software Solution
+## 03 — Emunah Reminders
+### Digital Lifestyle & Reminder Application
 
-A digital application focused on accommodation-related ordering and business workflows.
+A purpose-driven web application designed to support Jewish daily routines through digital reminders and lifestyle tools.
 
-**Project focus:**
-- Digital business processes
-- Hospitality-oriented software
-- User-centered application design
+**Project highlights:**
 
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/Tslil157-bot/zimmer-order)
+- User-oriented application design
+- Digital reminder functionality
+- Daily lifestyle support
+- Accessible user experience
+- Published web application
 
-<!-- Add screenshot: assets/zimmer-order.png -->
+[![Live Application](https://img.shields.io/badge/Live_Application-059669?style=for-the-badge)](https://bemunashlema.co.il/)
 
----
-
-### 06 — Emunah Reminders
-#### Digital Lifestyle & Reminder Application
-
-A purpose-driven digital application focused on reminders and Jewish lifestyle support.
-
-**Project focus:**
-- Digital reminder experiences
-- User engagement
-- Purpose-driven product development
-- Accessible user interfaces
-
-[![Live Website](https://img.shields.io/badge/Live_Website-059669?style=for-the-badge)](https://bemunashlema.co.il/)
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/yardenswisa11-oss/emunah-reminders)
+[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/yardenswisa11-oss/emunah-reminders)
 
 <!-- Add screenshot: assets/emunah-reminders.png -->
 
 ---
 
-## Technical Capabilities
+# AI Applications & MVPs
 
-| Domain | Expertise |
-|---|---|
-| AI Development | AI-powered applications, conversational AI, integrations |
-| Frontend | React, JavaScript, responsive web applications |
-| Backend | Node.js, REST APIs, microservices |
-| Databases | MySQL, MongoDB, Supabase |
-| Cloud & DevOps | AWS, Azure, Docker, GitHub |
-| Product Development | MVPs, interactive prototypes, business applications |
-| Automation | Business workflows and AI integrations |
+## 04 — Business Buddy
+### AI-Powered Business Planning Assistant
+
+An intelligent business planning application that transforms entrepreneurial ideas into structured business plans through conversational AI.
+
+**Project highlights:**
+
+- Conversational AI integration
+- Personalized business planning
+- Guided information collection
+- Structured business plan generation
+- Market and competitive analysis
+- Financial and operational planning
+
+**Business objective:** Make professional business planning more accessible through AI-powered guidance.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge)](https://business-buddy-plan.lovable.app)
+
+<!-- Add screenshot: assets/business-buddy.png -->
 
 ---
 
-## Professional Services
+## 05 — Investor Horizon
+### Investor Relationship & Task Management
 
-- Custom AI Solutions
-- AI Integration & Business Automation
-- Full Stack Application Development
+A business management application designed to organize investor relationships, follow-up activities, and business development tasks.
+
+**Project highlights:**
+
+- Investor relationship tracking
+- Task management
+- Centralized information management
+- Structured business workflows
+- Dashboard-oriented experience
+
+**Business objective:** Help entrepreneurs manage investor-related activities and business development workflows.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge)](https://investor-horizon.lovable.app)
+
+<!-- Add screenshot: assets/investor-horizon.png -->
+
+---
+
+## 06 — Zimmer Order
+### Hospitality Software Solution
+
+A digital application focused on accommodation-related ordering and operational workflows.
+
+**Project highlights:**
+
+- Business process digitization
+- Hospitality-oriented software
+- Structured application workflows
+- User-centered product design
+
+Source code and project demonstrations available upon request.
+
+<!-- Add screenshot: assets/zimmer-order.png -->
+
+---
+
+# Software Engineering Expertise
+
+| Domain | Experience |
+|---|---|
+| Software Architecture | Full-stack applications, microservices, system design |
+| AI-Driven Development | AI-assisted engineering, AI integrations, conversational applications |
+| Frontend | React, JavaScript, responsive applications |
+| Backend | Node.js, REST APIs, microservices |
+| Database Management | MySQL, MongoDB, Supabase |
+| Cloud Infrastructure | AWS, Azure, Docker |
+| Quality Assurance | Software testing, debugging, validation |
+| Security | Access control, security reviews, application security |
+| Deployment | GitHub, CI/CD, cloud deployment |
+| Product Development | Business applications, MVPs, interactive prototypes |
+
+---
+
+# Development Approach
+
+My software development process includes:
+
+1. Business requirements analysis
+2. Technical architecture and planning
+3. AI-assisted software development
+4. Frontend and backend implementation
+5. Database and API integrations
+6. Testing and debugging
+7. Security considerations
+8. Deployment and ongoing improvements
+
+AI is an engineering accelerator — not a replacement for technical expertise, software quality, or engineering responsibility.
+
+---
+
+# Professional Services
+
+- AI-Driven Software Development
+- Custom AI Applications
+- Full Stack Development
+- AI Integrations & Business Automation
 - SaaS & MVP Development
 - Interactive Startup Prototypes
 - Internal Business Applications
@@ -166,8 +205,10 @@ A purpose-driven digital application focused on reminders and Jewish lifestyle s
 
 ---
 
-## Let's Build Something Together
+# Availability
 
-Available for freelance projects, remote collaborations, and AI-focused software development opportunities.
+Open to freelance opportunities, remote collaborations, and AI-driven software development projects.
 
-**From business idea to working digital product.**
+Selected source code and additional technical details are available upon request, subject to project confidentiality.
+
+**From business concept to working software.**
